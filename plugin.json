@@ -1,0 +1,17 @@
+{
+  "name": "reb-bidding-joint-venture-agreement",
+  "displayName": "Soạn thảo Thỏa thuận liên danh tham gia đấu thầu đúng Luật Đấu thầu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-bidding-joint-venture-agreement",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Thỏa thuận liên danh tham gia đấu thầu đúng Luật Đấu thầu - Thỏa thuận liên danh (TTLD) chuẩn pháp lý theo mẫu Thông tư 06/2024/TT-BKHĐT | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-bidding-joint-venture-agreement cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-bidding-joint-venture-agreement"
+  ]
+}
